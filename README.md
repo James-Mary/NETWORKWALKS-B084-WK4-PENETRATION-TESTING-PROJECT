@@ -25,7 +25,7 @@
   <img src="https://img.shields.io/badge/Networkwalks%20Tool-Password%20Hacker-238F89?style=flat-square&labelColor=000000" />
   <img src="https://img.shields.io/badge/GitHub-404040?style=flat-square&labelColor=0070C0&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/NetworkWalks-404040?style=flat-square&labelColor=C00000" />
-  <img src="https://img.shields.io/badge/AZIAGBEDO%20KOKOU%20SODJINE%20-%20CCEP-C00000?style=flat-square" />
+  <img src="https://img.shields.io/badge/IFEANYI%20JAMES%20CHIBUEZE%20-%20-C00000?style=flat-square" />
 </p>
 
 ---
@@ -110,9 +110,8 @@ Ultimately, the current website security does not meet the standards expected wi
 |---|---|
 | **Date** | 23 November 2026 |
 | **Version** | 1.0.0 |
-| **Author (Cybersecurity Professional)** | **AZIAGBEDO KOKOU SODJINE** |
+| **Author (Cybersecurity Professional)** | **IFEANYI JAMES CHIBUEZE** |
 | **Classification** | CONFIDENTIAL|
-| **Reference standards** | Compliant with ISO 27001:2022 and PASSI reference standard (ANSSI)|
 | **Client company** |Mediroza General Hospital|
 
 ---
